@@ -43,5 +43,5 @@ Estou construindo este portfólio de forma transparente e incremental, priorizan
 ## Contato
 
 - **LinkedIn:** www.linkedin.com/in/roberta-maisa
-- **E-mail:**robertamaysass15@gmail.com
+- **E-mail:** robertamaysass15@gmail.com
 - **Localização:** São Luís, MA — Brasil
